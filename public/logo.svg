@@ -1,0 +1,17 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- C shape in dark blue -->
+  <path d="M8 12C8 8.68629 10.6863 6 14 6H26C29.3137 6 32 8.68629 32 12V28C32 31.3137 29.3137 34 26 34H14C10.6863 34 8 31.3137 8 28V12Z" fill="#1e40af"/>
+  
+  <!-- Z shape in dark blue -->
+  <path d="M12 10H28L16 18L28 26H12L24 18L12 10Z" fill="#1e40af"/>
+  
+  <!-- C cutout to create the intertwined effect -->
+  <path d="M10 14C10 11.7909 11.7909 10 14 10H26C28.2091 10 30 11.7909 30 14V26C30 28.2091 28.2091 30 26 30H14C11.7909 30 10 28.2091 10 26V14Z" fill="white"/>
+  
+  <!-- Z shape with proper integration -->
+  <path d="M14 12H26L18 18L26 24H14L22 18L14 12Z" fill="#1e40af"/>
+  
+  <!-- Bright blue accents on Z shape -->
+  <path d="M18 12L26 12L22 16L26 20L18 20L22 16L18 12Z" fill="#3b82f6"/>
+  <path d="M14 20L22 20L18 24L22 28L14 28L18 24L14 20Z" fill="#3b82f6"/>
+</svg>

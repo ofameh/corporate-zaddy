@@ -1,0 +1,29 @@
+{
+  "short_name": "Corporate Zaddy",
+  "name": "Corporate Zaddy - Company Formation | Registration | Compliance",
+  "description": "Trusted corporate consulting firm with over 5 years of experience in Nigeria. Specializing in CAC registration, company formation, licensing, and corporate compliance.",
+  "icons": [
+    {
+      "src": "cz-logo.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "cz-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "cz-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff",
+  "categories": ["business", "finance", "legal"],
+  "lang": "en",
+  "dir": "ltr"
+}
